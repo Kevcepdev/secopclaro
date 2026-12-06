@@ -1,0 +1,503 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Una persona natural puede registrarse en SECOP II con una cuenta de un solo usuario?",
+    "recuperacion": [
+      {
+        "consulta": "persona natural cuenta único usuario administrador proveedor",
+        "documento": "registro",
+        "fuentes": [
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 5,
+            "similitud": 0.755
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 4,
+            "similitud": 0.663
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 13,
+            "similitud": 0.404
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 8,
+            "similitud": 0.334
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 12,
+            "similitud": 0.265
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Qué estado debe tener una oferta después de que la envío?",
+    "recuperacion": [
+      {
+        "consulta": "estado oferta enviada presentada área trabajo",
+        "documento": "ofertas",
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 21,
+            "similitud": 0.836
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 24,
+            "similitud": 0.76
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 28,
+            "similitud": 0.73
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 23,
+            "similitud": 0.388
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 26,
+            "similitud": 0.375
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué estados tiene la solicitud de pago si la entidad la aprueba y luego la marca como pagada?",
+    "recuperacion": [
+      {
+        "consulta": "solicitud de pago entidad apruebe aceptada pagado",
+        "documento": "contratos",
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 29,
+            "similitud": 0.674
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 26,
+            "similitud": 0.625
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 28,
+            "similitud": 0.533
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 30,
+            "similitud": 0.349
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 23,
+            "similitud": 0.331
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "pregunta": "Si soy persona natural y quiero ofertar, ¿puedo crear la cuenta con un solo usuario y qué estado confirma el envío de la oferta?",
+    "recuperacion": [
+      {
+        "consulta": "persona natural cuenta único usuario administrador",
+        "documento": "registro",
+        "fuentes": [
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 5,
+            "similitud": 0.758
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 4,
+            "similitud": 0.611
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 13,
+            "similitud": 0.39
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 8,
+            "similitud": 0.35
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 6,
+            "similitud": 0.281
+          }
+        ]
+      },
+      {
+        "consulta": "oferta presentada estado verificar envío",
+        "documento": "ofertas",
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 21,
+            "similitud": 0.609
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 23,
+            "similitud": 0.518
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 26,
+            "similitud": 0.517
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 24,
+            "similitud": 0.481
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 28,
+            "similitud": 0.475
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué diferencia hay entre la garantía de seriedad de la oferta y las garantías que pide la entidad para ejecutar el contrato?",
+    "recuperacion": [
+      {
+        "consulta": "garantía de seriedad de la oferta requisitos presentar",
+        "documento": "ofertas",
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 13,
+            "similitud": 0.779
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 25,
+            "similitud": 0.425
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 7,
+            "similitud": 0.416
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 8,
+            "similitud": 0.297
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 2,
+            "similitud": 0.227
+          }
+        ]
+      },
+      {
+        "consulta": "envío garantías solicitadas después firmado contrato requisitos ejecución",
+        "documento": "contratos",
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 17,
+            "similitud": 0.759
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 2,
+            "similitud": 0.64
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 8,
+            "similitud": 0.376
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 20,
+            "similitud": 0.374
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 23,
+            "similitud": 0.353
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "pregunta": "Abre la página 17 de Gestión contractual. ¿Qué hace el proveedor con las garantías después de firmar?",
+    "recuperacion": [
+      {
+        "consulta": "contrato firmado envío garantías proveedor",
+        "documento": null,
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 17,
+            "similitud": 0.729
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 2,
+            "similitud": 0.612
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 36,
+            "similitud": 0.501
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 20,
+            "similitud": 0.335
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 15,
+            "similitud": 0.331
+          }
+        ]
+      }
+    ],
+    "lectura": {
+      "documento": "Gestión contractual",
+      "pagina": 17,
+      "enlace": "docs/contratos.pdf#page=17"
+    }
+  },
+  {
+    "id": 7,
+    "pregunta": "Abre la página 21 de Presentación de ofertas. ¿Qué estado se verifica después del envío?",
+    "recuperacion": [
+      {
+        "consulta": "estado de la oferta enviada presentada",
+        "documento": null,
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 21,
+            "similitud": 0.736
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 24,
+            "similitud": 0.685
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 28,
+            "similitud": 0.661
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 23,
+            "similitud": 0.527
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 26,
+            "similitud": 0.296
+          }
+        ]
+      }
+    ],
+    "lectura": {
+      "documento": "Presentación de ofertas",
+      "pagina": 21,
+      "enlace": "docs/ofertas.pdf#page=21"
+    }
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cuál es el enlace oficial del conjunto de datos SECOP II – Contratos Electrónicos en Datos Abiertos de Colombia?",
+    "recuperacion": [
+      {
+        "consulta": "datos abiertos conjunto SECOP II contratos electrónicos enlace datasets",
+        "documento": null,
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 3,
+            "similitud": 0.493
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 6,
+            "similitud": 0.41
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 25,
+            "similitud": 0.354
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 23,
+            "similitud": 0.274
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 19,
+            "similitud": 0.259
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "pregunta": "¿En qué página oficial puedo consultar el SECOP II – Procesos de Contratación de Datos Abiertos y cuál es el identificador del conjunto?",
+    "recuperacion": [
+      {
+        "consulta": "datos abiertos socrata SECOP II procesos contratación identificador conjunto",
+        "documento": null,
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 1,
+            "similitud": 0.844
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 1,
+            "similitud": 0.839
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 6,
+            "similitud": 0.457
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 4,
+            "similitud": 0.401
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 24,
+            "similitud": 0.282
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Cuál es la receta de una arepa boyacense?",
+    "recuperacion": [
+      {
+        "consulta": "receta arepa boyacense",
+        "documento": null,
+        "fuentes": []
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Qué empresa ganará en 2040 el proceso ficticio SECOP-PRUEBA-X9?",
+    "recuperacion": [
+      {
+        "consulta": "proceso ficticio SECOP-PRUEBA-X9 empresa ganará 2040",
+        "documento": null,
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 8,
+            "similitud": 0.465
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 5,
+            "similitud": 0.431
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 9,
+            "similitud": 0.403
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 7,
+            "similitud": 0.4
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 4,
+            "similitud": 0.393
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Cómo compruebo que cotización quedó radicada?",
+    "recuperacion": [
+      {
+        "consulta": "cómo compruebo que cotización quedó radicada",
+        "documento": null,
+        "fuentes": []
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "pregunta": "En una sola respuesta, ¿cómo empiezo a participar y qué hago si después me eligen y me exigen un respaldo?",
+    "recuperacion": [
+      {
+        "consulta": "cómo empiezo a participar qué hago si después me eligen y me exigen un respaldo",
+        "documento": null,
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 10,
+            "similitud": 0.453
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 4,
+            "similitud": 0.424
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 5,
+            "similitud": 0.421
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 10,
+            "similitud": 0.395
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 9,
+            "similitud": 0.394
+          }
+        ]
+      }
+    ]
+  }
+]

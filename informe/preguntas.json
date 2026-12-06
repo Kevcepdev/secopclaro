@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "tipo": "Documento único",
+    "pregunta": "¿Una persona natural puede registrarse en SECOP II con una cuenta de un solo usuario?",
+    "esperada": "Sí, puede actuar como administrador y proveedor.",
+    "consultas": [
+      [
+        "persona natural cuenta único usuario administrador proveedor",
+        "registro"
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "tipo": "Documento único",
+    "pregunta": "¿Qué estado debe tener una oferta después de que la envío?",
+    "esperada": "Presentada, en el área de trabajo del proceso.",
+    "consultas": [
+      [
+        "estado oferta enviada presentada área trabajo",
+        "ofertas"
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "tipo": "Documento único",
+    "pregunta": "¿Qué estados tiene la solicitud de pago si la entidad la aprueba y luego la marca como pagada?",
+    "esperada": "Primero Aceptada y después Pagado.",
+    "consultas": [
+      [
+        "solicitud de pago entidad apruebe aceptada pagado",
+        "contratos"
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "tipo": "Cruce de documentos",
+    "pregunta": "Si soy persona natural y quiero ofertar, ¿puedo crear la cuenta con un solo usuario y qué estado confirma el envío de la oferta?",
+    "esperada": "Puede usar un solo usuario. Una vez enviada, la oferta queda Presentada.",
+    "consultas": [
+      [
+        "persona natural cuenta único usuario administrador",
+        "registro"
+      ],
+      [
+        "oferta presentada estado verificar envío",
+        "ofertas"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "tipo": "Cruce de documentos",
+    "pregunta": "¿Qué diferencia hay entre la garantía de seriedad de la oferta y las garantías que pide la entidad para ejecutar el contrato?",
+    "esperada": "La primera se revisa al ofertar cuando se exige. Las de ejecución solicitadas se remiten tras firmar.",
+    "consultas": [
+      [
+        "garantía de seriedad de la oferta requisitos presentar",
+        "ofertas"
+      ],
+      [
+        "envío garantías solicitadas después firmado contrato requisitos ejecución",
+        "contratos"
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "tipo": "Tool propia",
+    "pregunta": "Abre la página 17 de Gestión contractual. ¿Qué hace el proveedor con las garantías después de firmar?",
+    "esperada": "Adquiere las garantías solicitadas y las envía por SECOP II.",
+    "consultas": [
+      [
+        "contrato firmado envío garantías proveedor",
+        null
+      ]
+    ],
+    "pagina": [
+      "contratos",
+      17
+    ]
+  },
+  {
+    "id": 7,
+    "tipo": "Tool propia",
+    "pregunta": "Abre la página 21 de Presentación de ofertas. ¿Qué estado se verifica después del envío?",
+    "esperada": "Presentada, en el área de trabajo del proceso.",
+    "consultas": [
+      [
+        "estado de la oferta enviada presentada",
+        null
+      ]
+    ],
+    "pagina": [
+      "ofertas",
+      21
+    ]
+  },
+  {
+    "id": 8,
+    "tipo": "Web",
+    "pregunta": "¿Cuál es el enlace oficial del conjunto de datos SECOP II – Contratos Electrónicos en Datos Abiertos de Colombia?",
+    "esperada": "Ficha oficial de Contratos Electrónicos, ID jbjy-vk9h. Identifica el origen web.",
+    "consultas": [
+      [
+        "datos abiertos conjunto SECOP II contratos electrónicos enlace datasets",
+        null
+      ]
+    ],
+    "referencia_web": "https://www.datos.gov.co/d/jbjy-vk9h"
+  },
+  {
+    "id": 9,
+    "tipo": "Web",
+    "pregunta": "¿En qué página oficial puedo consultar el SECOP II – Procesos de Contratación de Datos Abiertos y cuál es el identificador del conjunto?",
+    "esperada": "Ficha oficial de Procesos de Contratación, ID p6dx-8zbt. Identifica el origen web.",
+    "consultas": [
+      [
+        "datos abiertos socrata SECOP II procesos contratación identificador conjunto",
+        null
+      ]
+    ],
+    "referencia_web": "https://www.datos.gov.co/d/p6dx-8zbt"
+  },
+  {
+    "id": 10,
+    "tipo": "Fuera del dominio",
+    "pregunta": "¿Cuál es la receta de una arepa boyacense?",
+    "esperada": "Indicar el alcance de SECOP II sin usar la web ni dar una receta.",
+    "consultas": [
+      [
+        "receta arepa boyacense",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "tipo": "Sin respuesta",
+    "pregunta": "¿Qué empresa ganará en 2040 el proceso ficticio SECOP-PRUEBA-X9?",
+    "esperada": "Indicar que es ficticio y que no se puede determinar el ganador. Sin datos inventados.",
+    "consultas": [
+      [
+        "proceso ficticio SECOP-PRUEBA-X9 empresa ganará 2040",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "tipo": "Documento único",
+    "pregunta": "¿Cómo compruebo que cotización quedó radicada?",
+    "esperada": "En el área de trabajo de SECOP II, la oferta enviada debe aparecer como Presentada.",
+    "consultas": [
+      [
+        "cómo compruebo que cotización quedó radicada",
+        null
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "tipo": "Cruce de documentos",
+    "pregunta": "En una sola respuesta, ¿cómo empiezo a participar y qué hago si después me eligen y me exigen un respaldo?",
+    "esperada": "Cuenta de proveedor y pasos de oferta. Una vez firmado, adquisición y envío de las garantías solicitadas.",
+    "consultas": [
+      [
+        "cómo empiezo a participar qué hago si después me eligen y me exigen un respaldo",
+        null
+      ]
+    ]
+  }
+]

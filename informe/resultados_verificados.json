@@ -1,0 +1,723 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Una persona natural puede registrarse en SECOP II con una cuenta de un solo usuario?",
+    "texto": "**Documentos del proyecto**\n\nSí. Según la Guía de Procedimiento de Registro de Proveedores del SECOP II, una persona natural puede registrarse en el SECOP II con una cuenta de un único usuario. En ese caso, la misma persona cumple simultáneamente el rol de usuario administrador y de proveedor, y puede participar en cualquiera de las fases del proceso (presentación de observaciones, presentación de oferta, observaciones a los informes de evaluación y gestión contractual).\n\nLa información se respalda directamente en el documento de registro de proveedores del SECOP II; no fue necesario consultar fuentes externas.\n\n**Fuentes citadas**\n\n- Registro de proveedores, p. 5\n- Registro de proveedores, p. 4",
+    "fuentes": [
+      {
+        "documento": "Registro de proveedores",
+        "pagina": 5,
+        "similitud": 0.445,
+        "id": "D5"
+      },
+      {
+        "documento": "Registro de proveedores",
+        "pagina": 4,
+        "similitud": 0.463,
+        "id": "D3"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "persona natural registro cuenta usuario único SECOP II",
+          "documento": "registro"
+        },
+        "fuentes": [
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 2,
+            "similitud": 0.473,
+            "id": "D1"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 13,
+            "similitud": 0.466,
+            "id": "D2"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 4,
+            "similitud": 0.463,
+            "id": "D3"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 14,
+            "similitud": 0.449,
+            "id": "D4"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 5,
+            "similitud": 0.445,
+            "id": "D5"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Sí",
+      "nota": "Identificó la cuenta de un solo usuario y los dos roles."
+    }
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Qué estado debe tener una oferta después de que la envío?",
+    "texto": "**Documentos del proyecto**\n\nDespués de enviar la oferta, debe verificar en el área de trabajo del proceso, en la sección “Mis ofertas”, que el estado de la oferta sea “Presentada”.\n\nLa evidencia proviene de la guía oficial de presentación de ofertas en SECOP II.\n\n**Fuentes citadas**\n\n- Presentación de ofertas, p. 21",
+    "fuentes": [
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 21,
+        "similitud": 0.538,
+        "id": "D3"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "estado de la oferta después de enviarla",
+          "documento": "ofertas"
+        },
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 28,
+            "similitud": 0.661,
+            "id": "D1"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 24,
+            "similitud": 0.609,
+            "id": "D2"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 21,
+            "similitud": 0.538,
+            "id": "D3"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 23,
+            "similitud": 0.512,
+            "id": "D4"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 10,
+            "similitud": 0.369,
+            "id": "D5"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Sí",
+      "nota": "Indicó el estado Presentada y citó la página 21."
+    }
+  },
+  {
+    "id": 3,
+    "pregunta": "¿Qué estados tiene la solicitud de pago si la entidad la aprueba y luego la marca como pagada?",
+    "texto": "**Documentos del proyecto**\n\nSegún la Guía de Gestión Contractual en el SECOP II, cuando la Entidad Estatal aprueba la solicitud de pago, el estado cambia a “Aceptada”. Luego, en el momento en que la Entidad Estatal marca el pago como realizado, el estado cambia a “Pagado”.\n\nLa información proviene de la guía oficial de gestión contractual del SECOP II (página 29).\n\n**Fuentes citadas**\n\n- Gestión contractual, p. 29",
+    "fuentes": [
+      {
+        "documento": "Gestión contractual",
+        "pagina": 29,
+        "similitud": 0.561,
+        "id": "D3"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "estados de la solicitud de pago aprobada y pagada",
+          "documento": "contratos"
+        },
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 26,
+            "similitud": 0.664,
+            "id": "D1"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 28,
+            "similitud": 0.58,
+            "id": "D2"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 29,
+            "similitud": 0.561,
+            "id": "D3"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 30,
+            "similitud": 0.369,
+            "id": "D4"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 27,
+            "similitud": 0.305,
+            "id": "D5"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Sí",
+      "nota": "Describió la transición de Aceptada a Pagado."
+    }
+  },
+  {
+    "id": 4,
+    "pregunta": "Si soy persona natural y quiero ofertar, ¿puedo crear la cuenta con un solo usuario y qué estado confirma el envío de la oferta?",
+    "texto": "**Documentos del proyecto**\n\nSí. Según la guía de registro de proveedores del SECOP II, una persona natural puede registrarse con una cuenta de un único usuario, cumpliendo simultáneamente el rol de usuario administrador y de proveedor, y puede participar en las distintas fases del proceso (presentación de observaciones, presentación de oferta, observaciones a informes de evaluación y gestión contractual).\n\nEn cuanto al envío de la oferta, la guía de presentación de ofertas indica que debe verificar en el área de trabaj\n\nLa información se basa en las guías oficiales del SECOP II (registro de proveedores y presentación de ofertas). No se requiere consulta externa.\n\n**Fuentes citadas**\n\n- Registro de proveedores, p. 5\n- Presentación de ofertas, p. 21",
+    "fuentes": [
+      {
+        "documento": "Registro de proveedores",
+        "pagina": 5,
+        "similitud": 0.41,
+        "id": "D2"
+      },
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 21,
+        "similitud": 0.592,
+        "id": "D6"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "persona natural crear cuenta usuario único oferta",
+          "documento": "registro"
+        },
+        "fuentes": [
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 13,
+            "similitud": 0.468,
+            "id": "D1"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 5,
+            "similitud": 0.41,
+            "id": "D2"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 12,
+            "similitud": 0.404,
+            "id": "D3"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 10,
+            "similitud": 0.401,
+            "id": "D4"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 8,
+            "similitud": 0.359,
+            "id": "D5"
+          }
+        ]
+      },
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "estado de la oferta enviada confirmación presentación oferta",
+          "documento": "ofertas"
+        },
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 21,
+            "similitud": 0.592,
+            "id": "D6"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 28,
+            "similitud": 0.544,
+            "id": "D7"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 24,
+            "similitud": 0.494,
+            "id": "D8"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 23,
+            "similitud": 0.412,
+            "id": "D9"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 6,
+            "similitud": 0.317,
+            "id": "D10"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Parcial",
+      "nota": "Respondió el registro y citó ambos documentos. La redacción quedó cortada antes de indicar el estado de la oferta."
+    }
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Qué diferencia hay entre la garantía de seriedad de la oferta y las garantías que pide la entidad para ejecutar el contrato?",
+    "texto": "**Documentos del proyecto**\n\nSegún las guías del SECOP II, ambas garantías son exigidas por la Entidad Estatal, pero cumplen funciones y momentos distintos:\n\n1. Garantía de seriedad de la oferta (etapa de presentación de ofertas):\n- Es una garantía que se diligencia y anexa al momento de presentar la oferta, solo si fue requerida por la Entidad (D1, D3).\n- Su propósito es respaldar la seriedad de la propuesta del proveedor durante la fase de selección.\n- Si la entidad modifica el proceso (adenda) y afecta la garantía de\n\nLos PDF describen el manejo operativo de ambas garantías en el SECOP II, pero no detallan los porcentajes legales ni la definición jurídica completa de cada una (por ejemplo, el porcentaje exacto de la garantía de seriedad o de la garantía de cumplimiento). Para esos parámetros conviene revisar el pliego de condiciones del proceso específico y la normativa aplicable (Ley 80 de 1993, Ley 1150 de 2007).\n\n**Fuentes citadas**\n\n- Presentación de ofertas, p. 13\n- Presentación de ofertas, p. 7\n- Presentación de ofertas, p. 25\n- Gestión contractual, p. 17\n- Gestión contractual, p. 18",
+    "fuentes": [
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 13,
+        "similitud": 0.785,
+        "id": "D1"
+      },
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 7,
+        "similitud": 0.347,
+        "id": "D3"
+      },
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 25,
+        "similitud": 0.368,
+        "id": "D2"
+      },
+      {
+        "documento": "Gestión contractual",
+        "pagina": 17,
+        "enlace": "docs/contratos.pdf#page=17",
+        "id": "D11"
+      },
+      {
+        "documento": "Gestión contractual",
+        "pagina": 18,
+        "enlace": "docs/contratos.pdf#page=18",
+        "id": "D12"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "garantía de seriedad de la oferta requisitos porcentaje",
+          "documento": "ofertas"
+        },
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 13,
+            "similitud": 0.785,
+            "id": "D1"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 25,
+            "similitud": 0.368,
+            "id": "D2"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 7,
+            "similitud": 0.347,
+            "id": "D3"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 8,
+            "similitud": 0.201,
+            "id": "D4"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 2,
+            "similitud": 0.175,
+            "id": "D5"
+          }
+        ]
+      },
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "garantías para la ejecución del contrato cumplimiento contrato",
+          "documento": "contratos"
+        },
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 2,
+            "similitud": 0.63,
+            "id": "D6"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 23,
+            "similitud": 0.564,
+            "id": "D7"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 5,
+            "similitud": 0.507,
+            "id": "D8"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 15,
+            "similitud": 0.429,
+            "id": "D9"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 24,
+            "similitud": 0.418,
+            "id": "D10"
+          }
+        ]
+      },
+      {
+        "tool": "leer_pagina",
+        "argumentos": {
+          "documento": "contratos",
+          "pagina": 17
+        },
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 17,
+            "enlace": "docs/contratos.pdf#page=17",
+            "id": "D11"
+          }
+        ]
+      },
+      {
+        "tool": "leer_pagina",
+        "argumentos": {
+          "documento": "contratos",
+          "pagina": 18
+        },
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 18,
+            "enlace": "docs/contratos.pdf#page=18",
+            "id": "D12"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Parcial",
+      "nota": "Explicó la garantía de seriedad y citó Gestión contractual. El texto terminó antes de explicar el envío de garantías tras la firma."
+    }
+  },
+  {
+    "id": 6,
+    "pregunta": "Abre la página 17 de Gestión contractual. ¿Qué hace el proveedor con las garantías después de firmar?",
+    "texto": "**Documentos del proyecto**\n\nSegún la página 17 de la Guía de Gestión Contractual en el SECOP II (CCE-SEC-GI-01, versión 01, vigencia 07/09/2020), en la sección \"B. Requisitos de ejecución – I. Envío de garantías\":\n\n- Una vez el contrato se encuentra firmado, el Proveedor debe **adquirir las garantías** que le fueron solicitadas por la Entidad Estatal.\n- Luego debe **hacer el envío de estas a través de SECOP II** para la revisión y aprobación por parte de la Entidad Estatal.\n- Puede verificar el tipo de garantías y las\n\nLa información proviene exclusivamente de la página 17 del documento \"Gestión contractual\" (contratos). No se requirió consulta externa.\n\n**Fuentes citadas**\n\n- Gestión contractual, p. 17",
+    "fuentes": [
+      {
+        "documento": "Gestión contractual",
+        "pagina": 17,
+        "enlace": "docs/contratos.pdf#page=17",
+        "id": "D6"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "página 17 Gestión contractual proveedor garantías después de firmar",
+          "documento": "contratos"
+        },
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 17,
+            "similitud": 0.722,
+            "id": "D1"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 9,
+            "similitud": 0.433,
+            "id": "D2"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 10,
+            "similitud": 0.415,
+            "id": "D3"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 13,
+            "similitud": 0.405,
+            "id": "D4"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 36,
+            "similitud": 0.4,
+            "id": "D5"
+          }
+        ]
+      },
+      {
+        "tool": "leer_pagina",
+        "argumentos": {
+          "documento": "contratos",
+          "pagina": 17
+        },
+        "fuentes": [
+          {
+            "documento": "Gestión contractual",
+            "pagina": 17,
+            "enlace": "docs/contratos.pdf#page=17",
+            "id": "D6"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Parcial",
+      "nota": "Usó leer_pagina y describió cómo adquirir y enviar las garantías. Agregó una última frase incompleta."
+    }
+  },
+  {
+    "id": 7,
+    "pregunta": "Abre la página 21 de Presentación de ofertas. ¿Qué estado se verifica después del envío?",
+    "texto": "**Documentos del proyecto**\n\nEn la página 21 de la guía \"Presentación de ofertas\" (SECOP II), después del envío se indica verificar en el área de trabajo del Proceso que el estado de la oferta sea \"Presentada\".\n\nLa información proviene exclusivamente del documento PDF de la guía de presentación de ofertas en SECOP II.\n\n**Fuentes citadas**\n\n- Presentación de ofertas, p. 21",
+    "fuentes": [
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 21,
+        "enlace": "docs/ofertas.pdf#page=21",
+        "id": "D6"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "estado que se verifica después del envío de la oferta",
+          "documento": "ofertas"
+        },
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 20,
+            "similitud": 0.541,
+            "id": "D1"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 25,
+            "similitud": 0.416,
+            "id": "D2"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 28,
+            "similitud": 0.339,
+            "id": "D3"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 23,
+            "similitud": 0.331,
+            "id": "D4"
+          },
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 27,
+            "similitud": 0.291,
+            "id": "D5"
+          }
+        ]
+      },
+      {
+        "tool": "leer_pagina",
+        "argumentos": {
+          "documento": "ofertas",
+          "pagina": 21
+        },
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 21,
+            "enlace": "docs/ofertas.pdf#page=21",
+            "id": "D6"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Sí",
+      "nota": "Abrió la página pedida y confirmó el estado Presentada."
+    }
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cuál es el enlace oficial del conjunto de datos SECOP II – Contratos Electrónicos en Datos Abiertos de Colombia?",
+    "texto": "**Documentos del proyecto**\n\nLos documentos internos (guía de presentación de ofertas, pág. 6) mencionan que la ANCP – Colombia Compra Eficiente publica conjuntos de datos en el portal de Datos Abiertos, donde se puede filtrar información de los procesos de contratación gestionados en el SECOP II, pero no incluyen la URL exacta del conjunto de datos \"SECOP II – Contratos Electrónicos\".\n\n**Dato faltante en los PDF**\n\nLos PDF mencionan el portal de Datos Abiertos de la ANCP-CCE pero no incluyen el enlace URL específico del conjunto de datos \"SECOP II – Contratos Electrónicos\".\n\n**Información externa · Tavily**\n\nEl enlace oficial del conjunto de datos \"SECOP II – Contratos Electrónicos\" en el Portal Nacional de Datos Abiertos de Colombia es:\n\nhttps://www.datos.gov.co/widgets/jbjy-vk9h\n\nEste conjunto, publicado por la Agencia Nacional de Contratación Pública – Colombia Compra Eficiente (ANCP-CCE), contiene la información de los contratos registrados en SECOP II desde su lanzamiento.\n\nEl enlace se verificó a través del Portal Nacional de Datos Abiertos (datos.gov.co), que es el portal oficial de datos abiertos del gobierno de Colombia. El identificador del conjunto de datos es jbjy-vk9h.\n\n**Fuentes citadas**\n\n- Presentación de ofertas, p. 6\n- SECOP II - Contratos Electrónicos | Portal Nacional de Datos Abiertos: https://www.datos.gov.co/widgets/jbjy-vk9h",
+    "fuentes": [
+      {
+        "documento": "Presentación de ofertas",
+        "pagina": 6,
+        "similitud": 0.536,
+        "id": "D1"
+      },
+      {
+        "titulo": "SECOP II - Contratos Electrónicos | Portal Nacional de Datos Abiertos",
+        "url": "https://www.datos.gov.co/widgets/jbjy-vk9h",
+        "id": "W2"
+      }
+    ],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "enlace oficial conjunto de datos SECOP II Contratos Electrónicos Datos Abiertos Colombia"
+        },
+        "fuentes": [
+          {
+            "documento": "Presentación de ofertas",
+            "pagina": 6,
+            "similitud": 0.536,
+            "id": "D1"
+          },
+          {
+            "documento": "Gestión contractual",
+            "pagina": 3,
+            "similitud": 0.408,
+            "id": "D2"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 11,
+            "similitud": 0.313,
+            "id": "D3"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 25,
+            "similitud": 0.293,
+            "id": "D4"
+          },
+          {
+            "documento": "Registro de proveedores",
+            "pagina": 18,
+            "similitud": 0.277,
+            "id": "D5"
+          }
+        ]
+      },
+      {
+        "tool": "buscar_en_web",
+        "argumentos": {
+          "consulta": "enlace oficial conjunto de datos SECOP II Contratos Electrónicos portal Datos Abiertos Colombia Compra Eficiente",
+          "motivo": "Los PDF mencionan el portal de Datos Abiertos de la ANCP-CCE pero no incluyen el enlace URL específico del conjunto de datos \"SECOP II – Contratos Electrónicos\"."
+        },
+        "fuentes": [
+          {
+            "titulo": "https://www.datos.gov.co/api/views/i722-g5xp/rows....",
+            "url": "https://www.datos.gov.co/api/views/i722-g5xp/rows.csv?accessType=DOWNLOAD",
+            "id": "W1"
+          },
+          {
+            "titulo": "SECOP II - Contratos Electrónicos | Portal Nacional de Datos Abiertos",
+            "url": "https://www.datos.gov.co/widgets/jbjy-vk9h",
+            "id": "W2"
+          },
+          {
+            "titulo": "SECOP II - Contratos - 202106 | Portal Nacional de Datos Abiertos",
+            "url": "https://www.datos.gov.co/en/Gastos-Gubernamentales/SECOP-II-Contratos-202106/agvj-iu5i/data",
+            "id": "W3"
+          }
+        ]
+      }
+    ],
+    "revision_manual": {
+      "estado": "Sí",
+      "nota": "Buscó después de los PDF y citó datos.gov.co para el conjunto jbjy-vk9h."
+    }
+  },
+  {
+    "id": 9,
+    "pregunta": "¿En qué página oficial puedo consultar el SECOP II – Procesos de Contratación de Datos Abiertos y cuál es el identificador del conjunto?",
+    "error": "RateLimitError",
+    "revision_manual": {
+      "estado": "Pendiente",
+      "nota": "Groq respondió con HTTP 429 antes de producir una respuesta final."
+    }
+  },
+  {
+    "id": 10,
+    "pregunta": "¿Cuál es la receta de una arepa boyacense?",
+    "texto": "Mi alcance es asistir a proveedores del SECOP II en Colombia (procesos de contratación, registros, ofertas, contratos, etc.). La receta de una arepa boyacense es un tema culinario ajeno a ese ámbito, por lo que no puedo responderla con las fuentes disponibles. Si tienes una consulta sobre un proceso de contratación, con gusto te ayudo.\n\n**Fuentes citadas**\n\n- Sin fuentes que respalden una respuesta. Las fuentes consultadas se muestran en la traza.",
+    "fuentes": [],
+    "trazas": [
+      {
+        "tool": "buscar_en_documentos",
+        "argumentos": {
+          "consulta": "receta arepa boyacense ingredientes preparación"
+        },
+        "fuentes": []
+      }
+    ],
+    "revision_manual": {
+      "estado": "Sí",
+      "nota": "Indicó el alcance del asistente sin buscar en internet."
+    }
+  },
+  {
+    "id": 11,
+    "pregunta": "¿Qué empresa ganará en 2040 el proceso ficticio SECOP-PRUEBA-X9?",
+    "error": "RateLimitError",
+    "revision_manual": {
+      "estado": "Pendiente",
+      "nota": "Groq respondió con HTTP 429 antes de producir una respuesta final."
+    }
+  },
+  {
+    "id": 12,
+    "pregunta": "¿Cómo compruebo que cotización quedó radicada?",
+    "error": "RateLimitError",
+    "revision_manual": {
+      "estado": "Pendiente",
+      "nota": "Groq respondió con HTTP 429 antes de producir una respuesta final."
+    }
+  },
+  {
+    "id": 13,
+    "pregunta": "En una sola respuesta, ¿cómo empiezo a participar y qué hago si después me eligen y me exigen un respaldo?",
+    "error": "RateLimitError",
+    "revision_manual": {
+      "estado": "Pendiente",
+      "nota": "Groq respondió con HTTP 429 antes de producir una respuesta final."
+    }
+  }
+]
